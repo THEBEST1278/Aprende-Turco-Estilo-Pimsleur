@@ -1,0 +1,112 @@
+# Aprende turco de oído
+
+*Kulaktan Türkçe*
+
+Un curso de **turco** (el de todos los días en Estambul, con *sen*, tú, y *siz*, usted) gratis, explicado en
+español, que se aprende **escuchando y hablando, sin tener que leer al principio**. Funciona como Pimsleur y Anki
+juntos. El narrador habla español; las voces hablan turco. El turco se dice exactamente como se escribe, pero
+unas letras suenan distinto que en español, así que **cada frase trae una guía de pronunciación con la sílaba
+fuerte en mayúsculas**: *teşekkür ederim* es *te-shek-KÜR e-DE-rim*.
+
+Está hecho a partir de [Learn Thai by Ear](https://github.com/newhopelaw/learn-thai) de NewhopeLaw: el mismo
+método y el mismo motor.
+
+## Cómo usarlo
+
+1. **Cada día: Palabras.** Toca Empezar. Unos 15 minutos.
+2. **Después de cada unidad: Conversar.** Su lección pone las palabras en una conversación. Sin manos,
+   de 20 a 30 minutos.
+3. **Desde la segunda semana: Sonidos.** Cómo suena cada letra turca y la armonía de las vocales, unos minutos
+   al día.
+4. **Unos minutos, cuando puedas: Escuchar › Oye el acento y Sonidos difíciles.**
+
+La tarjeta **Hoy** en Palabras siempre dice qué sigue. Ver [docs/FIRST-MONTH.md](docs/FIRST-MONTH.md).
+
+## La pronunciación
+
+- **La guía** la hace `app/lang.js` a partir de la escritura, con ortografía española: *c* es dj, *ş* es sh, *j*
+  es zh, *ğ* no se dice (*dağ* es *daa*, *değil* es *de-YİL*). Las vocales ı, ö y ü se quedan como están: la
+  pestaña Sonidos las enseña.
+- **El acento** cae casi siempre en la última sílaba, y se mueve al agregar terminaciones (*ev-LER*, *ev-ler-DE*).
+  Las excepciones (lugares, palabritas, terminaciones sin acento) están en `app/lang.js`.
+- **Sonidos:** 23 tarjetas en 5 grupos, cada sonido comparado con el español.
+- **Sonidos › Acento:** dónde cae la sílaba fuerte y cómo se mueve cuando la palabra crece.
+- **Escuchar › Sonidos difíciles:** ı o i, o u ö, u o ü, c o ç, s o ş, e o a.
+- **Toca cualquier palabra** en el texto que se ilumina: la tarjeta la separa en sílabas y dice qué significa.
+
+## El método
+
+- **Palabras** son tarjetas de audio con repaso espaciado. Cada frase tiene dos tarjetas: *¿Qué significa?*
+  (turco → español, entrena el oído) y *¿Cómo se dice…?* (español → turco, entrena la boca).
+- **Conversar** es una lección al estilo Pimsleur para cada unidad, alrededor de una conversación entre
+  Emre y Elif ([app/dialogues.js](app/dialogues.js)).
+- **Canciones:** un canto del acento, la canción de cuna *Dandini dandini dastana*, *Üsküdar’a gider iken* y la
+  primera estrofa del himno, *İstiklal Marşı*.
+- **Familias de palabras:** las que comparten una raíz o una terminación: *göz*, *gözlük*; *simitçi*, *işçi*.
+
+### Las voces
+
+Las voces son las voces neuronales de Microsoft, Ahmet (aquí Emre) y Emel (Elif), hechas con
+[edge-tts](https://github.com/rany2/edge-tts) (`tools/generate_audio.py`). El narrador en español es la voz del
+navegador. Las grabaciones de un hablante nativo reemplazan a las voces de computadora frase por frase: se
+graban en [record.html](record.html), con los pasos de [docs/RECORDING-GUIDE.md](docs/RECORDING-GUIDE.md).
+
+## Estado
+
+- **40 unidades (A1 y A2)**: 529 frases, 36 conversaciones, frases nuevas para escuchar, 4 canciones.
+- Cada frase debe revisarla un hablante nativo: [docs/REVIEW.md](docs/REVIEW.md).
+
+## Cómo está organizado
+
+```
+index.html              la app
+app/lang.js             lo que el motor necesita saber del turco
+app/course.js           el curso: unidades y frases  ← aquí se agrega material
+app/dialogues.js        una conversación para cada unidad
+app/lexicon.js          el significado de cada palabra, para la tarjeta de la palabra
+app/letters.js          los sonidos y la ortografía, para la pestaña Sonidos
+app/tones.js            la página Acento, y los pares de Sonidos difíciles
+app/drills.js           frases nuevas para Escuchar › Frases nuevas
+app/etymology.js        de qué está hecha cada palabra, y las familias
+app/songs.js            las canciones
+app/app.js              el motor (del curso de tailandés), en español
+audio/male, audio/female    las voces de computadora (tools/generate_audio.py)
+audio/native            las grabaciones de un hablante nativo (tools/add_native.py)
+worker/                 la sincronización entre dispositivos (un Cloudflare Worker)
+```
+
+### Agregar frases
+
+Agrega un item a una unidad de `app/course.js`:
+
+```js
+I('want-tea', 'un té, por favor', 'Bir çay, lütfen.'),
+```
+
+Y luego:
+
+```sh
+pip install edge-tts
+node tools/check_course.js          # errores: frases repetidas, palabras, sin significado
+python3 tools/generate_audio.py     # las voces para cada frase nueva
+node tools/recording_list.js        # las listas para grabar
+sh tools/bump.sh                    # versión nueva, para que las apps instaladas se actualicen
+```
+
+## Mazo de Anki
+
+Todo el curso (menos las canciones) es también un mazo de Anki, con submazos para las unidades, los sonidos,
+las conversaciones, las frases nuevas y las familias de palabras, y las mismas grabaciones (la de un hablante
+nativo donde la hay). `.github/workflows/anki.yml` lo vuelve a crear cada vez que cambian el curso o sus audios
+y lo adjunta a la [versión anki](../../releases/tag/anki); la pestaña Ayuda tiene el enlace. Para crearlo tú
+mismo: `pip install genanki && python tools/make_anki.py`.
+
+## Publicar
+
+La app son archivos estáticos: no hay nada que compilar. Con **GitHub Pages**: **Settings › Pages**,
+**Deploy from a branch**, rama `main`, carpeta `/ (root)`. La sincronización entre dispositivos corre en
+un Cloudflare Worker (`worker/`), en la dirección `syncUrl` de `app/lang.js`.
+
+## Licencia
+
+CC BY-SA 4.0, como el curso de tailandés del que viene. Ver [LICENSE](LICENSE).
