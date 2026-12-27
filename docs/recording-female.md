@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 811 recorded so far.
+For a woman: these are the forms a woman says. 0 of 843 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1001,3 +1001,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `750eb1d1f7` | Ahmet’in evi. | AH-me-tin e-Vİ. | example for ’: La casa de Ahmet. |  |
 | `a24c108c7d` | teşekkürler | te-shek-kür-LER | name of Teşekkürler (letter) |  |
 | `769dc761e3` | Teşekkürler, görüşürüz! | te-shek-kür-LER, gö-rü-shü-RÜZ! | example for Teşekkürler: ¡Gracias, nos vemos! |  |
+
+## Short texts
+
+| File name | Turco | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `6785074591` | açık | a-CHIK | Letreros en la calle: Abierto |  |
+| `d3cea19ab1` | bugün kapalı | BU-gün ka-pa-LI | Letreros en la calle: Cerrado hoy |  |
+| `2cee47acaa` | çıkış | chı-KISH | Letreros en la calle: Salida |  |
+| `d23802200d` | tuvalet | tu-va-LET | Letreros en la calle: Baño |  |
+| `220b7ca917` | eczane | edj-za-NE | Letreros en la calle: Farmacia |  |
+| `85db900fd4` | merhaba! benim adım Elif. | MER-ha-ba! be-NİM a-DIM e-LİF. | Elif se presenta: ¡Hola! Me llamo Elif. |  |
+| `f5e69d7fb6` | otuz yaşındayım ve öğretmenim. | o-TUZ ya-shın-DA-yım ve ö-ret-ME-nim. | Elif se presenta: Tengo treinta años y soy maestra. |  |
+| `a07b61302c` | evliyim ve iki çocuğum var. | ev-Lİ-yim ve i-Kİ cho-dju-UM var. | Elif se presenta: Estoy casada y tengo dos hijos. |  |
+| `6b3690fe16` | müziği severim. | mü-zi-Yİ se-VE-rim. | Elif se presenta: Me gusta la música. |  |
+| `92b21532d5` | lütfen pazara git. | LÜT-fen pa-za-RA guit. | La lista de compras: Por favor, ve al mercado. |  |
+| `4484769c29` | ekmek, süt ve yumurta lazım. | ek-MEK, süt ve yu-mur-TA la-ZIM. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `df0897056f` | bir kilo da domates. | bir ki-LO da do-ma-TES. | La lista de compras: Y un kilo de tomates. |  |
+| `d014894971` | balık alma, çok pahalı. | ba-LIK al-MA, chok pa-ha-LI. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `c67f183794` | teşekkürler! akşam görüşürüz. | te-shek-kür-LER! ak-SHAM gö-rü-shü-RÜZ. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `9a21a3039c` | merhaba! şimdi İzmir’deyim. | MER-ha-ba! SHİM-di İZ-mir-de-yim. | Un mensaje desde Esmirna: ¡Hola! Ahora estoy en Esmirna. |  |
+| `29fc7315bc` | buraya ilk defa geliyorum, çok güzel. | BU-ra-ya ilk de-FA gue-Lİ-yo-rum, chok gü-ZEL. | Un mensaje desde Esmirna: Es mi primera vez aquí, y es muy bonito. |  |
+| `2d0ffbb009` | dün müzeye gittim. | dün mü-ze-YE guit-TİM. | Un mensaje desde Esmirna: Ayer fui al museo. |  |
+| `e202699a61` | yemekler çok lezzetli ve ucuz. | ye-mek-LER chok lez-zet-Lİ ve u-DJUZ. | Un mensaje desde Esmirna: La comida es muy buena y es barata. |  |
+| `5998793666` | yarın yağmur yağacak, o yüzden otelde kalacağım. | YA-rın yaa-MUR ya-a-DJAK, o yüz-DEN o-tel-DE ka-la-dja-IM. | Un mensaje desde Esmirna: Mañana va a llover, así que me quedo en el hotel. |  |
+| `6e16e4e8aa` | seni özledim! | se-Nİ öz-le-DİM! | Un mensaje desde Esmirna: ¡Te extraño! |  |
+| `b496f09688` | merhaba canım! bugün nasılsın? | MER-ha-ba dja-NIM! BU-gün NA-sıl-sın? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `b5eac263a5` | annen ateşin var diyor. | an-NEN a-te-SHİN var Dİ-yor. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `ffa6c4796d` | çay iç ve çok uyu. | chay ich ve chok u-YU. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `17f0095cb8` | yarın işe gitme. | YA-rın i-SHE GUİT-me. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `b832c99ff8` | senin için dua ediyorum. | se-NİN i-CHİN du-A e-Dİ-yo-rum. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `2daa25ac5c` | geçmiş olsun! Allah’a emanet ol! | guech-MİSH OL-sun! al-LA-ha e-ma-NET ol! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `015b4edf1e` | bir gün Zeynep pazara gitti. | bir gün ZEY-nep pa-za-RA guit-Tİ. | La billetera perdida: Un día, Zeynep fue al mercado. |  |
+| `7e837313e5` | birden "cüzdanım nerede?" dedi. | bir-DEN "djüz-da-NIM NE-re-de?" de-Dİ. | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `6074778f4f` | çok endişeliydi. | chok en-di-she-liy-Dİ. | La billetera perdida: Estaba muy preocupada. |  |
+| `76b249dc6c` | bir adam "bu sizin cüzdanınız mı?" dedi. | bir a-DAM "bu si-ZİN djüz-da-nı-NIZ mı?" de-Dİ. | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `d9a88ccef4` | "evet! teşekkürler!" dedi Zeynep. | "E-vet! te-shek-kür-LER!" de-Dİ ZEY-nep. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Zeynep. |  |
+| `88738f4268` | sonunda mutluydu. "Allah’a şükür!" | so-nun-DA mut-luy-DU. "al-LA-ha shü-KÜR!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

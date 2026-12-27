@@ -832,3 +832,35 @@ return {
   "kolombiyalıyım": L("soy colombiano, soy colombiana", ["soy", "colombiano", "colombiana"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "müziği": { en: "la música (objeto)", match: ["la música"] },
+  "otobüsteyim": { en: "estoy en el autobús", match: ["estoy en el autobús"] },
+  "kafedeyim": { en: "estoy en el café", match: ["café"] },
+  "pazara": { en: "al mercado", match: ["al mercado"] },
+  "git": { en: "ve", match: ["ve"] },
+  "süt": { en: "leche", match: ["leche"] },
+  "yumurta": { en: "huevo, huevos", match: ["huevos"] },
+  "alma": { en: "no compres", match: ["no compres"] },
+  "şimdi": { en: "ahora", match: ["ahora"] },
+  "İzmir’deyim": { en: "estoy en Esmirna", match: ["estoy en esmirna"] },
+  "müzeye": { en: "al museo", match: ["al museo"] },
+  "yemekler": { en: "la comida, los platos", match: ["la comida"] },
+  "otelde": { en: "en el hotel", match: ["en el hotel"] },
+  "canım": { en: "mi amor, querido", match: ["mi amor"] },
+  "annen": { en: "tu mamá", match: ["tu mamá"] },
+  "diyor": { en: "dice", match: ["dice"] },
+  "iç": { en: "toma, bebe", match: ["toma"] },
+  "uyu": { en: "duerme", match: ["duerme"] },
+  "gitme": { en: "no vayas", match: ["no vayas"] },
+  "senin": { en: "tuyo, de ti", match: [] },
+  "ediyorum": { en: "hago (dua ediyorum: estoy orando)", match: [] },
+  "gitti": { en: "fue", match: ["fue"] },
+  "dedi": { en: "dijo", match: ["dijo"] },
+  "endişeliydi": { en: "estaba preocupado, preocupada", match: ["preocupada"] },
+  "adam": { en: "un hombre", match: ["un hombre"] },
+  "sizin": { en: "su, de usted", match: [] },
+  "cüzdanınız": { en: "su billetera", match: ["billetera"] },
+  "mutluydu": { en: "estaba feliz", match: ["estaba feliz"] },
+});

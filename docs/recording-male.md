@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 812 recorded so far.
+For a man: these are the forms a man says. 0 of 828 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1002,3 +1002,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `750eb1d1f7` | Ahmet’in evi. | AH-me-tin e-Vİ. | example for ’: La casa de Ahmet. |  |
 | `a24c108c7d` | teşekkürler | te-shek-kür-LER | name of Teşekkürler (letter) |  |
 | `769dc761e3` | Teşekkürler, görüşürüz! | te-shek-kür-LER, gö-rü-shü-RÜZ! | example for Teşekkürler: ¡Gracias, nos vemos! |  |
+
+## Short texts
+
+| File name | Turco | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `6785074591` | açık | a-CHIK | Letreros en la calle: Abierto |  |
+| `d3cea19ab1` | bugün kapalı | BU-gün ka-pa-LI | Letreros en la calle: Cerrado hoy |  |
+| `2cee47acaa` | çıkış | chı-KISH | Letreros en la calle: Salida |  |
+| `d23802200d` | tuvalet | tu-va-LET | Letreros en la calle: Baño |  |
+| `220b7ca917` | eczane | edj-za-NE | Letreros en la calle: Farmacia |  |
+| `abffa728d7` | merhaba! özür dilerim, geç kaldım. | MER-ha-ba! ö-ZÜR di-LE-rim, guech kal-DIM. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `8a1829caac` | çok yağmur yağıyor. | chok yaa-MUR ya-I-yor. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `4c27557e2c` | otobüsteyim. | o-to-büs-TE-yim. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `962f344a5e` | on dakika sonra kafedeyim. | on da-ki-KA SON-ra ka-fe-DE-yim. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `b1e75cd2b8` | çok acıktım! görüşürüz! | chok a-djık-TIM! gö-rü-shü-RÜZ! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `015b4edf1e` | bir gün Zeynep pazara gitti. | bir gün ZEY-nep pa-za-RA guit-Tİ. | La billetera perdida: Un día, Zeynep fue al mercado. |  |
+| `7e837313e5` | birden "cüzdanım nerede?" dedi. | bir-DEN "djüz-da-NIM NE-re-de?" de-Dİ. | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `6074778f4f` | çok endişeliydi. | chok en-di-she-liy-Dİ. | La billetera perdida: Estaba muy preocupada. |  |
+| `76b249dc6c` | bir adam "bu sizin cüzdanınız mı?" dedi. | bir a-DAM "bu si-ZİN djüz-da-nı-NIZ mı?" de-Dİ. | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `d9a88ccef4` | "evet! teşekkürler!" dedi Zeynep. | "E-vet! te-shek-kür-LER!" de-Dİ ZEY-nep. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Zeynep. |  |
+| `88738f4268` | sonunda mutluydu. "Allah’a şükür!" | so-nun-DA mut-luy-DU. "al-LA-ha shü-KÜR!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
